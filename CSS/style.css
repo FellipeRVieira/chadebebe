@@ -20,8 +20,8 @@ body{
     min-height: 100vh;
     overflow: hidden;
     padding: 40px 14px;
-    background-image: radial-gradient(#EADFCF 3px, transparent 3.5px);
-    background-size: 34px 34px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='240' viewBox='0 0 220 240' fill='none' stroke='%236B4F3A' stroke-width='2.2' stroke-linejoin='round' stroke-linecap='round' opacity='.6'%3E%3Cg transform='translate(34 36) rotate(-15) scale(.42) translate(-45 -45)'%3E%3Ccircle cx='45' cy='62' r='17' stroke-width='7' stroke='%23A9AD93'/%3E%3Cellipse cx='45' cy='40' rx='32' ry='15' fill='%23F6EBDB'/%3E%3Cpath d='M33 30 C 28 4, 62 4, 57 30 Z' fill='%23D9B48F'/%3E%3C/g%3E%3Cg transform='translate(160 44) rotate(22) scale(.32) translate(-35 -65)'%3E%3Cpath d='M27 28 C 22 4, 48 4, 43 28 Z' fill='%23D9B48F'/%3E%3Crect x='14' y='42' width='42' height='80' rx='16' fill='%23FBF6EC'/%3E%3Cpath d='M17 78 H53 V108 C53 116 47 120 40 120 H30 C22 120 17 116 17 108 Z' fill='%23EBD9BF' stroke='none'/%3E%3Crect x='16' y='27' width='38' height='17' rx='5' fill='%23A9AD93'/%3E%3Cpath d='M45 62 H56 M45 76 H56 M45 90 H56'/%3E%3C/g%3E%3Cg transform='translate(96 128) rotate(-12) scale(.7) translate(-22 -26)'%3E%3Cpath d='M10 2 H30 V26 L42 34 C46 38 44 46 38 48 L18 48 C12 48 8 42 10 36 Z' fill='%23D9B48F'/%3E%3Crect x='10' y='2' width='20' height='9' fill='%23A9AD93'/%3E%3C/g%3E%3Cg transform='translate(182 142) rotate(12) scale(1.1)'%3E%3Cpath d='M0 -12 L3.5 -4 L12 -3.7 L5.5 2 L7.5 10.5 L0 6 L-7.5 10.5 L-5.5 2 L-12 -3.7 L-3.5 -4 Z' fill='%23E8CFAE'/%3E%3C/g%3E%3Cg transform='translate(34 164) rotate(10) scale(1.3)'%3E%3Cpath d='M0 7 C-15 -4 -9 -15 0 -7 C9 -15 15 -4 0 7 Z' fill='%23E3B9A5'/%3E%3C/g%3E%3Cg transform='translate(130 206)'%3E%3Ccircle cx='-12' cy='-10' r='5.5' fill='%23B98C63'/%3E%3Ccircle cx='12' cy='-10' r='5.5' fill='%23B98C63'/%3E%3Ccircle cx='0' cy='0' r='14' fill='%23B98C63'/%3E%3Cellipse cx='0' cy='5' rx='6' ry='4.5' fill='%23EFDCC0'/%3E%3Ccircle cx='-5' cy='-2' r='1.3' fill='%234F3B2C' stroke='none'/%3E%3Ccircle cx='5' cy='-2' r='1.3' fill='%234F3B2C' stroke='none'/%3E%3Cellipse cx='0' cy='3.5' rx='2' ry='1.4' fill='%234F3B2C' stroke='none'/%3E%3C/g%3E%3C/svg%3E");
+    background-size: 220px 240px;
 }
 
 .convite{
@@ -30,7 +30,7 @@ body{
     width: 100%;
     max-width: 620px;
     overflow: hidden;
-    background: #FBF6EC;
+    background: linear-gradient(to right, rgba(251, 246, 236, 0.74) 0, rgba(251, 246, 236, 0.96) 20%, rgba(251, 246, 236, 0.96) 80%, rgba(251, 246, 236, 0.74) 100%);
     border-radius: 22px;
     box-shadow: 0 18px 40px rgba(79, 59, 44, 0.22);
 }
