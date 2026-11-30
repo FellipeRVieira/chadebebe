@@ -1,3 +1,5 @@
+/*Base*/
+
 *{
     margin: 0;
     padding: 0;
@@ -5,46 +7,456 @@
 }
 
 body{
-    background: #faf9f5;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 500;
+    color: #4F3B2C;
+    background: #DDCDB8;
+}
+
+.pagina{
+    position: relative;
     display: flex;
-    align-items: center;
     justify-content: center;
     min-height: 100vh;
-    font-family: -apple-system,BlinkMacSystemFont,sans-serif;
+    overflow: hidden;
+    padding: 40px 14px;
+    background-image: radial-gradient(#EADFCF 3px, transparent 3.5px);
+    background-size: 34px 34px;
 }
 
-#__bundler_loading{
-    position: fixed;
-    bottom: 20px;
-    right: 20px;
-    font: 13px/1.4 -apple-system,BlinkMacSystemFont,sans-serif;
-    color: #666;
-    background: #fff;
-    padding: 8px 14px;
-    border-radius: 8px;
-    box-shadow: 0 1px 4px rgba(0,0,0,0.12);
-    z-index: 10000;
-}
-
-#__bundler_thumbnail{
-    position: fixed;
-    inset: 0;
+.convite{
+    position: relative;
+    align-self: flex-start;
     width: 100%;
-    height: 100%;
+    max-width: 620px;
+    overflow: hidden;
+    background: #FBF6EC;
+    border-radius: 22px;
+    box-shadow: 0 18px 40px rgba(79, 59, 44, 0.22);
+}
+
+h1,
+h2{
+    font-family: 'Caveat Brush', cursive;
+    font-weight: 400;
+}
+
+.letra-desenhada{
+    font-family: 'Caveat Brush', cursive;
+}
+
+/*Enfeites laterais*/
+
+.enfeite{
+    position: absolute;
+    pointer-events: none;
+}
+
+.enfeite-chupeta{
+    top: 220px;
+    left: 9%;
+}
+
+.enfeite-mamadeira{
+    top: 380px;
+    right: 9%;
+}
+
+.enfeite-bloco{
+    top: 800px;
+    left: 11%;
+}
+
+.enfeite-estrela{
+    top: 1040px;
+    right: 11%;
+}
+
+/*Varal*/
+
+.varal{
+    display: block;
+    width: 100%;
+    margin-top: 8px;
+}
+
+/*Título*/
+
+.cabecalho{
+    padding: 12px 20px 0;
+    text-align: center;
+}
+
+.chamada{
+    font-family: 'Caveat', cursive;
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 1.1;
+    color: #7A5C44;
+    transform: rotate(-3deg);
+}
+
+.cabecalho h1{
+    margin-top: 4px;
+    font-size: clamp(62px, 17vw, 104px);
+    line-height: 0.95;
+}
+
+.etiqueta{
+    display: inline-block;
+    margin-top: 12px;
+    padding: 4px 22px 8px;
+    font-family: 'Caveat Brush', cursive;
+    font-size: 30px;
+    line-height: 1.2;
+    background: #D5D8C2;
+    border-radius: 6px 14px 8px 16px;
+    transform: rotate(-1.5deg);
+}
+
+/*Ursinho e revelação*/
+
+.revelacao{
     display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 8px 20px 0;
+    text-align: center;
+}
+
+.urso{
+    display: block;
+    width: 100%;
+    max-width: 390px;
+}
+
+.revelacao h2{
+    margin-top: 20px;
+    font-size: clamp(38px, 10vw, 52px);
+    line-height: 1.1;
+}
+
+.revelacao p{
+    max-width: 380px;
+    margin-top: 8px;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/*Data e calendário*/
+
+.data{
+    width: calc(100% - 40px);
+    max-width: 400px;
+    margin: 44px auto 0;
+    padding: 20px 16px 16px;
+    text-align: center;
+    background: #FFFDF8;
+    border: 2px solid #6B4F3A;
+    border-radius: 14px 18px 12px 20px;
+    transform: rotate(-1deg);
+}
+
+.data h2{
+    margin-bottom: 12px;
+    font-size: 36px;
+}
+
+.data p{
+    margin-top: 12px;
+    font-family: 'Caveat Brush', cursive;
+    font-size: 34px;
+    line-height: 1.2;
+}
+
+.calendario{
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    row-gap: 4px;
+    font-size: 15px;
+    line-height: 34px;
+}
+
+.calendario-semana{
+    font-weight: 700;
+    color: #7A5C44;
+}
+
+.calendario-destaque{
+    position: relative;
+    font-weight: 700;
+}
+
+.calendario-destaque svg{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    margin: -23px 0 0 -26px;
+}
+
+/*Local*/
+
+.local{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 52px 24px 0;
+    text-align: center;
+}
+
+.local h2{
+    font-size: 38px;
+}
+
+.local p{
+    max-width: 360px;
+    font-size: 21px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.local address{
+    font-size: 17px;
+    font-style: normal;
+    line-height: 1.7;
+}
+
+.botao{
+    display: inline-flex;
     align-items: center;
     justify-content: center;
-    background: #faf9f5;
-    z-index: 9999;
+    min-height: 50px;
+    margin-top: 12px;
+    padding: 0 30px;
+    font-size: 17px;
+    font-weight: 700;
+    color: #FFFFFF;
+    text-decoration: none;
+    background: #6B4F3A;
+    border-radius: 16px;
+    box-shadow: 0 5px 0 #3D2C20;
+    transition: transform .15s, box-shadow .15s;
 }
 
-#__bundler_thumbnail svg{
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
+.botao:hover{
+    transform: translateY(3px);
+    box-shadow: 0 2px 0 #3D2C20;
 }
 
-#__bundler_placeholder{
-    color: #999;
-    font-size: 14px;
+/*O que levar*/
+
+.presente{
+    width: calc(100% - 40px);
+    max-width: 440px;
+    margin: 52px auto 0;
+    padding: 8px;
+    background: #D5D8C2;
+    border-radius: 20px;
+    transform: rotate(1deg);
+}
+
+.presente-costura{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    padding: 22px 12px 24px;
+    text-align: center;
+    border: 2px dashed #6B4F3A;
+    border-radius: 14px;
+}
+
+.presente h2{
+    font-family: 'Caveat', cursive;
+    font-weight: 600;
+    font-size: 30px;
+}
+
+.presente p{
+    font-family: 'Caveat Brush', cursive;
+    font-size: 46px;
+    line-height: 1.1;
+}
+
+/*Rodapé*/
+
+.rodape{
+    margin-top: 44px;
+    text-align: center;
+}
+
+.rodape p{
+    margin: 0 20px 8px;
+    font-family: 'Caveat Brush', cursive;
+    font-size: 36px;
+    line-height: 1.2;
+}
+
+.rodape svg{
+    display: block;
+    margin: 0 auto;
+}
+
+.rodape-faixa{
+    height: 22px;
+    background: #A9AD93;
+}
+
+/*Animações*/
+
+.balanca{
+    transform-origin: 0px 0px;
+    animation: balanca 3.8s ease-in-out infinite alternate;
+}
+
+.baloes{
+    transform-origin: 258px 210px;
+    animation: baloes 4.5s ease-in-out infinite alternate;
+}
+
+.acena{
+    transform-origin: 122px 205px;
+    animation: acena 3.2s ease-in-out infinite;
+}
+
+.pisca{
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: pisca 4.6s infinite;
+}
+
+.respira{
+    transform-origin: 170px 310px;
+    animation: respira 3.6s ease-in-out infinite alternate;
+}
+
+.espia{
+    animation: espia 6s ease-in-out infinite;
+}
+
+.flutua{
+    animation: flutua 5s ease-in-out infinite alternate;
+}
+
+.coracao{
+    stroke-dasharray: 180;
+    animation: desenha 5s ease-in-out infinite;
+}
+
+/*Atrasos (precisam ficar depois das animações acima)*/
+
+.atraso-1{
+    animation-delay: -1s;
+}
+
+.atraso-2{
+    animation-delay: -2.4s;
+}
+
+.atraso-3{
+    animation-delay: -0.7s;
+}
+
+.atraso-4{
+    animation-delay: -1.8s;
+}
+
+@keyframes balanca{
+    from{
+        transform: rotate(-7deg);
+    }
+    to{
+        transform: rotate(7deg);
+    }
+}
+
+@keyframes baloes{
+    from{
+        transform: rotate(-4deg) translateY(2px);
+    }
+    to{
+        transform: rotate(4deg) translateY(-5px);
+    }
+}
+
+@keyframes acena{
+    0%, 50%, 100%{
+        transform: rotate(0deg);
+    }
+    60%, 80%{
+        transform: rotate(16deg);
+    }
+    70%, 90%{
+        transform: rotate(-4deg);
+    }
+}
+
+@keyframes pisca{
+    0%, 92%, 100%{
+        transform: scaleY(1);
+    }
+    95%{
+        transform: scaleY(0.1);
+    }
+}
+
+@keyframes respira{
+    from{
+        transform: scale(1);
+    }
+    to{
+        transform: scale(1.015, 1.025);
+    }
+}
+
+@keyframes espia{
+    0%, 100%{
+        transform: translateY(46px);
+    }
+    25%, 75%{
+        transform: translateY(0px);
+    }
+}
+
+@keyframes flutua{
+    from{
+        transform: translateY(-12px) rotate(-10deg);
+    }
+    to{
+        transform: translateY(14px) rotate(10deg);
+    }
+}
+
+@keyframes desenha{
+    0%{
+        stroke-dashoffset: 180;
+    }
+    35%, 90%{
+        stroke-dashoffset: 0;
+    }
+    100%{
+        stroke-dashoffset: -180;
+    }
+}
+
+/*Responsividade e acessibilidade*/
+
+@media (max-width: 900px){
+    .enfeite{
+        display: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce){
+    .balanca,
+    .baloes,
+    .acena,
+    .pisca,
+    .respira,
+    .espia,
+    .flutua,
+    .coracao{
+        animation: none;
+    }
 }
