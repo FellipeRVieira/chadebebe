@@ -279,6 +279,93 @@ h2{
     line-height: 1.1;
 }
 
+/*Sugestões de fraldas*/
+
+.fraldas{
+    width: 100%;
+    margin-top: 10px;
+}
+
+.fraldas-botao{
+    min-height: 46px;
+    margin-top: 0;
+    padding: 0 24px;
+    font-size: 16px;
+    list-style: none;
+    cursor: pointer;
+    gap: 10px;
+}
+
+.fraldas-botao::-webkit-details-marker{
+    display: none;
+}
+
+.fraldas-botao::after{
+    content: "";
+    width: 8px;
+    height: 8px;
+    margin-top: -3px;
+    border-right: 2.5px solid #FFFFFF;
+    border-bottom: 2.5px solid #FFFFFF;
+    transform: rotate(45deg);
+    transition: transform .2s, margin .2s;
+}
+
+.fraldas[open] .fraldas-botao::after{
+    margin-top: 4px;
+    transform: rotate(225deg);
+}
+
+.fraldas-lista{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    margin-top: 16px;
+    padding: 16px 12px 18px;
+    background: #FBF6EC;
+    border-radius: 14px;
+    animation: abre-fraldas .25s ease-out;
+}
+
+.fraldas-titulo{
+    font-family: 'Caveat', cursive;
+    font-weight: 600;
+    font-size: 26px;
+    line-height: 1.1;
+}
+
+.fraldas-titulo:not(:first-child){
+    margin-top: 8px;
+}
+
+.fraldas-opcoes{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    list-style: none;
+}
+
+.fraldas-opcoes li{
+    padding: 5px 16px;
+    font-size: 16px;
+    font-weight: 700;
+    background: #EBD9BF;
+    border-radius: 999px;
+}
+
+@keyframes abre-fraldas{
+    from{
+        opacity: 0;
+        transform: translateY(-6px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
 /*Rodapé*/
 
 .rodape{
@@ -456,7 +543,8 @@ h2{
     .respira,
     .espia,
     .flutua,
-    .coracao{
+    .coracao,
+    .fraldas-lista{
         animation: none;
     }
 }
