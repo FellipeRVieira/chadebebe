@@ -355,6 +355,32 @@ h2{
     border-radius: 999px;
 }
 
+.fraldas[open] .fraldas-titulo,
+.fraldas[open] .fraldas-opcoes li{
+    animation: surge-fralda .5s cubic-bezier(.34, 1.56, .64, 1) both;
+    animation-delay: var(--atraso, 0s);
+}
+
+.fraldas[open] .fraldas-lista > :nth-child(1){ --atraso: .10s; }
+.fraldas[open] .fraldas-lista > :nth-child(3){ --atraso: .55s; }
+.fraldas[open] .fraldas-opcoes:nth-of-type(1) li:nth-child(1){ --atraso: .20s; }
+.fraldas[open] .fraldas-opcoes:nth-of-type(1) li:nth-child(2){ --atraso: .32s; }
+.fraldas[open] .fraldas-opcoes:nth-of-type(1) li:nth-child(3){ --atraso: .44s; }
+.fraldas[open] .fraldas-opcoes:nth-of-type(2) li:nth-child(1){ --atraso: .65s; }
+.fraldas[open] .fraldas-opcoes:nth-of-type(2) li:nth-child(2){ --atraso: .77s; }
+.fraldas[open] .fraldas-opcoes:nth-of-type(2) li:nth-child(3){ --atraso: .89s; }
+
+@keyframes surge-fralda{
+    from{
+        opacity: 0;
+        transform: translateY(14px) scale(.6);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
 @keyframes abre-fraldas{
     from{
         opacity: 0;
@@ -405,12 +431,6 @@ h2{
 .acena{
     transform-origin: 122px 205px;
     animation: acena 3.2s ease-in-out infinite;
-}
-
-.pisca{
-    transform-box: fill-box;
-    transform-origin: center;
-    animation: pisca 4.6s infinite;
 }
 
 .respira{
@@ -479,15 +499,6 @@ h2{
     }
 }
 
-@keyframes pisca{
-    0%, 92%, 100%{
-        transform: scaleY(1);
-    }
-    95%{
-        transform: scaleY(0.1);
-    }
-}
-
 @keyframes respira{
     from{
         transform: scale(1);
@@ -539,12 +550,13 @@ h2{
     .balanca,
     .baloes,
     .acena,
-    .pisca,
     .respira,
     .espia,
     .flutua,
     .coracao,
-    .fraldas-lista{
+    .fraldas-lista,
+    .fraldas[open] .fraldas-titulo,
+    .fraldas[open] .fraldas-opcoes li{
         animation: none;
     }
 }

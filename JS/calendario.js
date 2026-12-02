@@ -54,3 +54,8 @@ function montarCalendario() {
 }
 
 montarCalendario();
+
+/* Respeita "reduzir movimento": desliga o piscar dos olhos do ursinho. */
+if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll('.pisca-smil').forEach(function (a) { a.remove(); });
+}
