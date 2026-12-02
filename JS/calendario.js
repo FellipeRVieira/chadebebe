@@ -10,7 +10,7 @@ const diasDaSemana = ['D', 'S', 'T', 'Q', 'Q', 'S', 'S'];
 
 const coracao = `
     <svg width="52" height="46" viewBox="0 0 52 46" fill="none">
-        <path class="coracao" d="M26 42 C 8 31, 2 22, 5 13 C 9 2, 22 3, 26 13 C 31 2, 45 3, 47 14 C 50 25, 38 35, 24 43" stroke="#B5694F" stroke-width="2.8" stroke-linecap="round"></path>
+        <path class="coracao" d="M26 42 C 8 31, 2 22, 5 13 C 9 2, 22 3, 26 13 C 31 2, 45 3, 47 14 C 50 25, 38 35, 24 43" stroke="#A16F58" stroke-width="2.8" stroke-linecap="round"></path>
     </svg>
 `;
 
